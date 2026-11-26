@@ -1,0 +1,13 @@
+{
+  "command": "train",
+  "models": [
+    "RPS_RC",
+    "RPS_SLP",
+    "HAR_RC",
+    "HAR_SLP",
+    "RPS_without_reservoir",
+    "HAR_without_reservoir"
+  ],
+  "numpy": "2.3.5",
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]"
+}

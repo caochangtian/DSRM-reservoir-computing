@@ -1,0 +1,38 @@
+{
+  "RPS_RC": {
+    "features": 432,
+    "PR": 432,
+    "NVM": 2592,
+    "total": 3024
+  },
+  "RPS_SLP": {
+    "features": 864,
+    "PR": 0,
+    "NVM": 5184,
+    "total": 5184
+  },
+  "RPS_without_reservoir": {
+    "features": 432,
+    "PR": 0,
+    "NVM": 2592,
+    "total": 2592
+  },
+  "HAR_RC": {
+    "features": 72,
+    "PR": 2304,
+    "NVM": 864,
+    "total": 3168
+  },
+  "HAR_SLP": {
+    "features": 768,
+    "PR": 0,
+    "NVM": 9216,
+    "total": 9216
+  },
+  "HAR_without_reservoir": {
+    "features": 72,
+    "PR": 0,
+    "NVM": 864,
+    "total": 864
+  }
+}

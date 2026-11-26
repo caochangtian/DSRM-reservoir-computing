@@ -1,0 +1,13 @@
+{
+  "models": 6,
+  "final_trainings": 18,
+  "max_difference_from_original_weights_and_mapping": 0.0,
+  "cv_fits": 120,
+  "cv_accuracy_macro_f1_confusion_equal_original": true,
+  "folds_rebuilt_from_seed_match": true,
+  "raw_preprocessing_exact": true,
+  "baseline_and_variability_statistics_equal_original": true,
+  "extracted_archive_runs_from_different_working_directory": true,
+  "extracted_file_checksums_verified": true,
+  "requires_original_machine_absolute_paths": false
+}

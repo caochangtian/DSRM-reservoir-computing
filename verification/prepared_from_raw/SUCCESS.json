@@ -1,0 +1,10 @@
+{
+  "RPS_binary_inputs": "exact_match",
+  "RPS_labels_and_partitions": "exact_match",
+  "HAR_raw_signals_labels_subjects": "exact_match",
+  "archives": {
+    "rps.zip": "c2403444395842ad04c53612bad54b574443eae17a0723117a2ff87b9d72194f",
+    "rps-test-set.zip": "c27ab9fa43ce40b2e453de711365b477f4424586edf0388116674fd320f07503",
+    "official_uci_har.zip": "c00b803081a5c797cd5e4b83700a9810b38d53d9d84e01917e090e1fdbc81031"
+  }
+}
