@@ -1,6 +1,10 @@
 # DSRM reservoir-computing reproducibility package
 
-This local package reproduces the six adopted RPS/HAR models, numerical confusion matrices, accuracy statistics, mapped-device counts, and independent empirical variability evaluation used in Figure 5 and Supplementary Notes 5–6 / Table 2. It does not reproduce device fabrication, acquire new electrical/TEM/XPS data, or run the first-principles and array-read-margin analyses. No manuscript files are modified by this package.
+English | [Chinese](README.zh-CN.md)
+
+Code and inputs accompanying **Dual-mode self-rectifying memristive 3D array for adaptive edge intelligence**.
+
+This repository reproduces the six adopted RPS/HAR models, numerical confusion matrices, accuracy statistics, mapped-device counts, and independent empirical variability evaluation used in Figure 5 and Supplementary Notes 5–6 / Table 2. It does not reproduce device fabrication, acquire new electrical/TEM/XPS data, or run the first-principles and array-read-margin analyses. No manuscript files are modified by this package.
 
 ## Environment
 
@@ -59,6 +63,10 @@ python make_figures.py --results verification/checkpoints/results.json
 
 Produces numerical accuracy/resource/confusion SVG panels and a metrics CSV. These reproduce the numerical content, not the manually composed illustration layouts of Figure 5. Device counts exclude digital processing, pooling, bias, peripheral circuits and routing. See reference/resources.json.
 
+## Reproducibility verification
+
+See [REPRODUCIBILITY.md](REPRODUCIBILITY.md) for the completed checks, numerical results, execution evidence and environment limits. [SHA256SUMS.json](SHA256SUMS.json) records file-integrity hashes.
+
 ## Files
 
 - src/: standalone feature, optimizer, device mapping and preprocessing implementations.
@@ -68,6 +76,9 @@ Produces numerical accuracy/resource/confusion SVG panels and a metrics CSV. The
 - models/: 18 adopted checkpoints, with no MLP or discarded 36D HAR control.
 - reference/: reference numerical targets, resource counts and original-source hashes.
 - verification/: execution evidence from this packaging run.
-- DATA_SOURCES.md: dataset attribution and provenance.
+- [REPRODUCIBILITY.md](REPRODUCIBILITY.md): verification summary and numerical results.
+- [DATA_SOURCES.md](DATA_SOURCES.md): dataset attribution and provenance.
+- [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md): third-party data licensing and attribution.
+- [README.zh-CN.md](README.zh-CN.md): Chinese documentation.
 
 This repository contains the application-simulation reproducibility package for the manuscript "Dual-mode self-rectifying memristive 3D array for adaptive edge intelligence". See DATA_SOURCES.md and THIRD_PARTY_NOTICES.md for data provenance and third-party terms. Original measurement and DFT-analysis code outside the application scope is not included.
