@@ -1,1 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400"><rect width="100%" height="100%" fill="white"/><text x="320" y="25" text-anchor="middle" font-family="Arial" font-size="18" fill="#222">RPS accuracy (%)</text><path d="M60 330.0H610" stroke="#ddd"/><text x="50" y="335.0" text-anchor="end" font-family="Arial" font-size="12" fill="#222">0</text><path d="M60 274.0H610" stroke="#ddd"/><text x="50" y="279.0" text-anchor="end" font-family="Arial" font-size="12" fill="#222">20</text><path d="M60 218.0H610" stroke="#ddd"/><text x="50" y="223.0" text-anchor="end" font-family="Arial" font-size="12" fill="#222">40</text><path d="M60 162.0H610" stroke="#ddd"/><text x="50" y="167.0" text-anchor="end" font-family="Arial" font-size="12" fill="#222">60</text><path d="M60 106.0H610" stroke="#ddd"/><text x="50" y="111.0" text-anchor="end" font-family="Arial" font-size="12" fill="#222">80</text><path d="M60 50.0H610" stroke="#ddd"/><text x="50" y="55.0" text-anchor="end" font-family="Arial" font-size="12" fill="#222">100</text><rect x="105" y="83.6200716845878" width="40" height="246.3799283154122" fill="#68afd0"/><text x="125" y="75.6200716845878" text-anchor="middle" font-family="Arial" font-size="11" fill="#222">87.99%</text><path d="M125 77.48978193117601V89.75036143799959M118 77.48978193117601H132M118 89.75036143799959H132" stroke="#222" fill="none"/><rect x="155" y="85.88064516129029" width="40" height="244.1193548387097" fill="#eb6046"/><text x="175" y="77.88064516129029" text-anchor="middle" font-family="Arial" font-size="11" fill="#222">87.19%</text><text x="150" y="355" text-anchor="middle" font-family="Arial" font-size="13" fill="#222">SLP</text><rect x="285" y="72.83154121863805" width="40" height="257.16845878136195" fill="#68afd0"/><text x="305" y="64.83154121863805" text-anchor="middle" font-family="Arial" font-size="11" fill="#222">91.85%</text><path d="M305 69.11861863409894V76.54446380317717M298 69.11861863409894H312M298 76.54446380317717H312" stroke="#222" fill="none"/><rect x="335" y="73.6444444444445" width="40" height="256.3555555555555" fill="#eb6046"/><text x="355" y="65.6444444444445" text-anchor="middle" font-family="Arial" font-size="11" fill="#222">91.56%</text><text x="330" y="355" text-anchor="middle" font-family="Arial" font-size="13" fill="#222">without reservoir</text><rect x="465" y="65.55555555555554" width="40" height="264.44444444444446" fill="#68afd0"/><text x="485" y="57.55555555555554" text-anchor="middle" font-family="Arial" font-size="11" fill="#222">94.44%</text><path d="M485 63.13600160118455V67.97510950992653M478 63.13600160118455H492M478 67.97510950992653H492" stroke="#222" fill="none"/><rect x="515" y="67.8763440860215" width="40" height="262.1236559139785" fill="#eb6046"/><text x="535" y="59.876344086021504" text-anchor="middle" font-family="Arial" font-size="11" fill="#222">93.62%</text><text x="510" y="355" text-anchor="middle" font-family="Arial" font-size="13" fill="#222">RC</text><text x="145" y="387" text-anchor="middle" font-family="Arial" font-size="12" fill="#222">Blue: without variability</text><text x="445" y="387" text-anchor="middle" font-family="Arial" font-size="12" fill="#222">Red: with variability</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 421" width="680" height="421" font-family="Arial, sans-serif">
+<rect x="0.00" y="0.00" width="680.00" height="421.00" fill="white"/>
+<text x="22.00" y="30.00" font-size="20" fill="#203347" text-anchor="start" font-weight="700">RPS · Classification accuracy (%)</text>
+<rect x="156.00" y="53.00" width="16.00" height="12.00" fill="#B2D0E1"/>
+<text x="178.00" y="65.00" font-size="14" fill="#203347" text-anchor="start" font-weight="400">Without variability</text>
+<rect x="352.00" y="53.00" width="16.00" height="12.00" fill="#4189B5"/>
+<text x="374.00" y="65.00" font-size="14" fill="#203347" text-anchor="start" font-weight="400">With variability</text>
+<line x1="74.00" x2="660.00" y1="362.00" y2="362.00" stroke="#DDE5EB" stroke-width="1"/>
+<text x="63.00" y="367.00" font-size="14" fill="#203347" text-anchor="end" font-weight="400">0</text>
+<line x1="74.00" x2="660.00" y1="308.00" y2="308.00" stroke="#DDE5EB" stroke-width="1"/>
+<text x="63.00" y="313.00" font-size="14" fill="#203347" text-anchor="end" font-weight="400">22</text>
+<line x1="74.00" x2="660.00" y1="254.00" y2="254.00" stroke="#DDE5EB" stroke-width="1"/>
+<text x="63.00" y="259.00" font-size="14" fill="#203347" text-anchor="end" font-weight="400">44</text>
+<line x1="74.00" x2="660.00" y1="200.00" y2="200.00" stroke="#DDE5EB" stroke-width="1"/>
+<text x="63.00" y="205.00" font-size="14" fill="#203347" text-anchor="end" font-weight="400">66</text>
+<line x1="74.00" x2="660.00" y1="146.00" y2="146.00" stroke="#DDE5EB" stroke-width="1"/>
+<text x="63.00" y="151.00" font-size="14" fill="#203347" text-anchor="end" font-weight="400">88</text>
+<line x1="74.00" x2="660.00" y1="92.00" y2="92.00" stroke="#DDE5EB" stroke-width="1"/>
+<text x="63.00" y="97.00" font-size="14" fill="#203347" text-anchor="end" font-weight="400">110</text>
+<text x="171.67" y="392.00" font-size="15" fill="#203347" text-anchor="middle" font-weight="700">SLP</text>
+<rect x="107.07" y="146.02" width="61.20" height="215.98" fill="#B2D0E1"/>
+<line x1="137.67" x2="137.67" y1="140.64" y2="151.39" stroke="#203347" stroke-width="1.6"/>
+<line x1="131.67" x2="143.67" y1="140.64" y2="140.64" stroke="#203347" stroke-width="1.6"/>
+<line x1="131.67" x2="143.67" y1="151.39" y2="151.39" stroke="#203347" stroke-width="1.6"/>
+<text x="137.67" y="131.64" font-size="14" fill="#203347" text-anchor="middle" font-weight="700">87.99</text>
+<rect x="175.07" y="148.00" width="61.20" height="214.00" fill="#4189B5"/>
+<line x1="205.67" x2="205.67" y1="142.74" y2="153.26" stroke="#203347" stroke-width="1.6"/>
+<line x1="199.67" x2="211.67" y1="142.74" y2="142.74" stroke="#203347" stroke-width="1.6"/>
+<line x1="199.67" x2="211.67" y1="153.26" y2="153.26" stroke="#203347" stroke-width="1.6"/>
+<text x="205.67" y="133.74" font-size="14" fill="#203347" text-anchor="middle" font-weight="700">87.19</text>
+<text x="367.00" y="392.00" font-size="15" fill="#203347" text-anchor="middle" font-weight="700">Without reservoir</text>
+<rect x="302.40" y="136.56" width="61.20" height="225.44" fill="#B2D0E1"/>
+<line x1="333.00" x2="333.00" y1="133.31" y2="139.81" stroke="#203347" stroke-width="1.6"/>
+<line x1="327.00" x2="339.00" y1="133.31" y2="133.31" stroke="#203347" stroke-width="1.6"/>
+<line x1="327.00" x2="339.00" y1="139.81" y2="139.81" stroke="#203347" stroke-width="1.6"/>
+<text x="333.00" y="124.31" font-size="14" fill="#203347" text-anchor="middle" font-weight="700">91.85</text>
+<rect x="370.40" y="137.27" width="61.20" height="224.73" fill="#4189B5"/>
+<line x1="401.00" x2="401.00" y1="133.45" y2="141.09" stroke="#203347" stroke-width="1.6"/>
+<line x1="395.00" x2="407.00" y1="133.45" y2="133.45" stroke="#203347" stroke-width="1.6"/>
+<line x1="395.00" x2="407.00" y1="141.09" y2="141.09" stroke="#203347" stroke-width="1.6"/>
+<text x="401.00" y="124.45" font-size="14" fill="#203347" text-anchor="middle" font-weight="700">91.56</text>
+<text x="562.33" y="392.00" font-size="15" fill="#203347" text-anchor="middle" font-weight="700">With reservoir</text>
+<rect x="497.73" y="130.18" width="61.20" height="231.82" fill="#B2D0E1"/>
+<line x1="528.33" x2="528.33" y1="128.06" y2="132.30" stroke="#203347" stroke-width="1.6"/>
+<line x1="522.33" x2="534.33" y1="128.06" y2="128.06" stroke="#203347" stroke-width="1.6"/>
+<line x1="522.33" x2="534.33" y1="132.30" y2="132.30" stroke="#203347" stroke-width="1.6"/>
+<text x="528.33" y="119.06" font-size="14" fill="#203347" text-anchor="middle" font-weight="700">94.44</text>
+<rect x="565.73" y="132.22" width="61.20" height="229.78" fill="#4189B5"/>
+<line x1="596.33" x2="596.33" y1="130.01" y2="134.43" stroke="#203347" stroke-width="1.6"/>
+<line x1="590.33" x2="602.33" y1="130.01" y2="130.01" stroke="#203347" stroke-width="1.6"/>
+<line x1="590.33" x2="602.33" y1="134.43" y2="134.43" stroke="#203347" stroke-width="1.6"/>
+<text x="596.33" y="121.01" font-size="14" fill="#203347" text-anchor="middle" font-weight="700">93.62</text>
+<line x1="74.00" x2="660.00" y1="362.00" y2="362.00" stroke="#203347" stroke-width="1"/>
+</svg>

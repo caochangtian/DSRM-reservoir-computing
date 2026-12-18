@@ -1,1 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400"><rect width="100%" height="100%" fill="white"/><text x="320" y="25" text-anchor="middle" font-family="Arial" font-size="18" fill="#222">HAR active-device count</text><rect x="115" y="86.52173913043478" width="70" height="243.47826086956522" fill="#397db7"/><rect x="115" y="86.52173913043478" width="70" height="0.0" fill="#eb6046"/><text x="150" y="76.52173913043478" text-anchor="middle" font-family="Arial" font-size="13" fill="#222">9216</text><text x="150" y="355" text-anchor="middle" font-family="Arial" font-size="13" fill="#222">SLP</text><rect x="295" y="307.17391304347825" width="70" height="22.82608695652174" fill="#397db7"/><rect x="295" y="307.17391304347825" width="70" height="0.0" fill="#eb6046"/><text x="330" y="297.17391304347825" text-anchor="middle" font-family="Arial" font-size="13" fill="#222">864</text><text x="330" y="355" text-anchor="middle" font-family="Arial" font-size="13" fill="#222">without reservoir</text><rect x="475" y="307.17391304347825" width="70" height="22.82608695652174" fill="#397db7"/><rect x="475" y="246.30434782608694" width="70" height="60.869565217391305" fill="#eb6046"/><text x="510" y="236.30434782608694" text-anchor="middle" font-family="Arial" font-size="13" fill="#222">3168</text><text x="510" y="355" text-anchor="middle" font-family="Arial" font-size="13" fill="#222">RC</text><text x="320" y="387" text-anchor="middle" font-family="Arial" font-size="12" fill="#222">Red: PR cells; blue: NVM cells</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 421" width="680" height="421" font-family="Arial, sans-serif">
+<rect x="0.00" y="0.00" width="680.00" height="421.00" fill="white"/>
+<text x="22.00" y="30.00" font-size="20" fill="#203347" text-anchor="start" font-weight="700">HAR · Active cells</text>
+<rect x="276.00" y="53.00" width="16.00" height="12.00" fill="#4189B5"/>
+<text x="298.00" y="65.00" font-size="14" fill="#203347" text-anchor="start" font-weight="400">NVM</text>
+<rect x="344.00" y="53.00" width="16.00" height="12.00" fill="#DE7B75"/>
+<text x="366.00" y="65.00" font-size="14" fill="#203347" text-anchor="start" font-weight="400">PR</text>
+<line x1="74.00" x2="660.00" y1="362.00" y2="362.00" stroke="#DDE5EB" stroke-width="1"/>
+<text x="63.00" y="367.00" font-size="14" fill="#203347" text-anchor="end" font-weight="400">0</text>
+<line x1="74.00" x2="660.00" y1="308.00" y2="308.00" stroke="#DDE5EB" stroke-width="1"/>
+<text x="63.00" y="313.00" font-size="14" fill="#203347" text-anchor="end" font-weight="400">2,000</text>
+<line x1="74.00" x2="660.00" y1="254.00" y2="254.00" stroke="#DDE5EB" stroke-width="1"/>
+<text x="63.00" y="259.00" font-size="14" fill="#203347" text-anchor="end" font-weight="400">4,000</text>
+<line x1="74.00" x2="660.00" y1="200.00" y2="200.00" stroke="#DDE5EB" stroke-width="1"/>
+<text x="63.00" y="205.00" font-size="14" fill="#203347" text-anchor="end" font-weight="400">6,000</text>
+<line x1="74.00" x2="660.00" y1="146.00" y2="146.00" stroke="#DDE5EB" stroke-width="1"/>
+<text x="63.00" y="151.00" font-size="14" fill="#203347" text-anchor="end" font-weight="400">8,000</text>
+<line x1="74.00" x2="660.00" y1="92.00" y2="92.00" stroke="#DDE5EB" stroke-width="1"/>
+<text x="63.00" y="97.00" font-size="14" fill="#203347" text-anchor="end" font-weight="400">10,000</text>
+<text x="171.67" y="392.00" font-size="15" fill="#203347" text-anchor="middle" font-weight="700">SLP</text>
+<rect x="141.07" y="113.17" width="61.20" height="248.83" fill="#4189B5"/>
+<rect x="141.07" y="113.17" width="61.20" height="0.00" fill="#DE7B75"/>
+<text x="171.67" y="104.17" font-size="14" fill="#203347" text-anchor="middle" font-weight="700">9,216</text>
+<text x="367.00" y="392.00" font-size="15" fill="#203347" text-anchor="middle" font-weight="700">Without reservoir</text>
+<rect x="336.40" y="338.67" width="61.20" height="23.33" fill="#4189B5"/>
+<rect x="336.40" y="338.67" width="61.20" height="0.00" fill="#DE7B75"/>
+<text x="367.00" y="329.67" font-size="14" fill="#203347" text-anchor="middle" font-weight="700">864</text>
+<text x="562.33" y="392.00" font-size="15" fill="#203347" text-anchor="middle" font-weight="700">With reservoir</text>
+<rect x="531.73" y="338.67" width="61.20" height="23.33" fill="#4189B5"/>
+<rect x="531.73" y="276.46" width="61.20" height="62.21" fill="#DE7B75"/>
+<text x="562.33" y="267.46" font-size="14" fill="#203347" text-anchor="middle" font-weight="700">3,168</text>
+<line x1="74.00" x2="660.00" y1="362.00" y2="362.00" stroke="#203347" stroke-width="1"/>
+</svg>

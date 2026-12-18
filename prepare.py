@@ -8,7 +8,7 @@ ROOT=Path(__file__).resolve().parent
 URLS={'rps.zip':'https://storage.googleapis.com/download.tensorflow.org/data/rps.zip','rps-test-set.zip':'https://storage.googleapis.com/download.tensorflow.org/data/rps-test-set.zip','official_uci_har.zip':'https://archive.ics.uci.edu/static/public/240/human+activity+recognition+using+smartphones.zip'}
 
 def main():
- p=argparse.ArgumentParser();p.add_argument('--rps-dir',type=Path,default=ROOT/'data/raw');p.add_argument('--har-archive',type=Path,default=ROOT/'data/raw/official_uci_har.zip');p.add_argument('--output-dir',type=Path,default=ROOT/'verification/prepared_from_raw');p.add_argument('--download',action='store_true');a=p.parse_args();a.output_dir.mkdir(parents=True,exist_ok=True)
+ p=argparse.ArgumentParser();p.add_argument('--rps-dir',type=Path,default=ROOT/'outputs/raw');p.add_argument('--har-archive',type=Path,default=ROOT/'outputs/raw/official_uci_har.zip');p.add_argument('--output-dir',type=Path,default=ROOT/'outputs/prepared_from_raw');p.add_argument('--download',action='store_true');a=p.parse_args();a.output_dir.mkdir(parents=True,exist_ok=True)
  for fn,url in URLS.items():
   target=a.har_archive if fn=='official_uci_har.zip' else a.rps_dir/fn
   if not target.exists():

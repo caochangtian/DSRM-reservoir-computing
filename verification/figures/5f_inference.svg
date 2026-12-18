@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 421" width="680" height="421" font-family="Arial, sans-serif">
+<rect x="0.00" y="0.00" width="680.00" height="421.00" fill="white"/>
+<text x="22.00" y="30.00" font-size="20" fill="#203347" text-anchor="start" font-weight="700">Inference energy (μJ per sample)</text>
+<rect x="276.00" y="53.00" width="16.00" height="12.00" fill="#4189B5"/>
+<text x="298.00" y="65.00" font-size="14" fill="#203347" text-anchor="start" font-weight="400">SLP</text>
+<rect x="344.00" y="53.00" width="16.00" height="12.00" fill="#DE7B75"/>
+<text x="366.00" y="65.00" font-size="14" fill="#203347" text-anchor="start" font-weight="400">RC</text>
+<line x1="74.00" x2="660.00" y1="362.00" y2="362.00" stroke="#DDE5EB" stroke-width="1"/>
+<text x="63.00" y="367.00" font-size="14" fill="#203347" text-anchor="end" font-weight="400">0</text>
+<line x1="74.00" x2="660.00" y1="308.00" y2="308.00" stroke="#DDE5EB" stroke-width="1"/>
+<text x="63.00" y="313.00" font-size="14" fill="#203347" text-anchor="end" font-weight="400">1</text>
+<line x1="74.00" x2="660.00" y1="254.00" y2="254.00" stroke="#DDE5EB" stroke-width="1"/>
+<text x="63.00" y="259.00" font-size="14" fill="#203347" text-anchor="end" font-weight="400">2</text>
+<line x1="74.00" x2="660.00" y1="200.00" y2="200.00" stroke="#DDE5EB" stroke-width="1"/>
+<text x="63.00" y="205.00" font-size="14" fill="#203347" text-anchor="end" font-weight="400">3</text>
+<line x1="74.00" x2="660.00" y1="146.00" y2="146.00" stroke="#DDE5EB" stroke-width="1"/>
+<text x="63.00" y="151.00" font-size="14" fill="#203347" text-anchor="end" font-weight="400">4</text>
+<line x1="74.00" x2="660.00" y1="92.00" y2="92.00" stroke="#DDE5EB" stroke-width="1"/>
+<text x="63.00" y="97.00" font-size="14" fill="#203347" text-anchor="end" font-weight="400">5</text>
+<text x="220.50" y="392.00" font-size="15" fill="#203347" text-anchor="middle" font-weight="700">RPS</text>
+<rect x="155.90" y="235.25" width="61.20" height="126.75" fill="#4189B5"/>
+<text x="186.50" y="226.25" font-size="14" fill="#203347" text-anchor="middle" font-weight="700">2.347</text>
+<rect x="223.90" y="285.13" width="61.20" height="76.87" fill="#DE7B75"/>
+<text x="254.50" y="276.13" font-size="14" fill="#203347" text-anchor="middle" font-weight="700">1.423</text>
+<text x="513.50" y="392.00" font-size="15" fill="#203347" text-anchor="middle" font-weight="700">HAR</text>
+<rect x="448.90" y="136.67" width="61.20" height="225.33" fill="#4189B5"/>
+<text x="479.50" y="127.67" font-size="14" fill="#203347" text-anchor="middle" font-weight="700">4.173</text>
+<rect x="516.90" y="264.30" width="61.20" height="97.70" fill="#DE7B75"/>
+<text x="547.50" y="255.30" font-size="14" fill="#203347" text-anchor="middle" font-weight="700">1.809</text>
+<line x1="74.00" x2="660.00" y1="362.00" y2="362.00" stroke="#203347" stroke-width="1"/>
+</svg>

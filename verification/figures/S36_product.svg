@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 421" width="680" height="421" font-family="Arial, sans-serif">
+<rect x="0.00" y="0.00" width="680.00" height="421.00" fill="white"/>
+<text x="22.00" y="30.00" font-size="20" fill="#203347" text-anchor="start" font-weight="700">Energy–area product (μJ mm²)</text>
+<rect x="272.00" y="53.00" width="16.00" height="12.00" fill="#4189B5"/>
+<text x="294.00" y="65.00" font-size="14" fill="#203347" text-anchor="start" font-weight="400">RPS</text>
+<rect x="340.00" y="53.00" width="16.00" height="12.00" fill="#DE7B75"/>
+<text x="362.00" y="65.00" font-size="14" fill="#203347" text-anchor="start" font-weight="400">HAR</text>
+<line x1="74.00" x2="660.00" y1="362.00" y2="362.00" stroke="#DDE5EB" stroke-width="1"/>
+<text x="63.00" y="367.00" font-size="14" fill="#203347" text-anchor="end" font-weight="400">0</text>
+<line x1="74.00" x2="660.00" y1="308.00" y2="308.00" stroke="#DDE5EB" stroke-width="1"/>
+<text x="63.00" y="313.00" font-size="14" fill="#203347" text-anchor="end" font-weight="400">22</text>
+<line x1="74.00" x2="660.00" y1="254.00" y2="254.00" stroke="#DDE5EB" stroke-width="1"/>
+<text x="63.00" y="259.00" font-size="14" fill="#203347" text-anchor="end" font-weight="400">44</text>
+<line x1="74.00" x2="660.00" y1="200.00" y2="200.00" stroke="#DDE5EB" stroke-width="1"/>
+<text x="63.00" y="205.00" font-size="14" fill="#203347" text-anchor="end" font-weight="400">66</text>
+<line x1="74.00" x2="660.00" y1="146.00" y2="146.00" stroke="#DDE5EB" stroke-width="1"/>
+<text x="63.00" y="151.00" font-size="14" fill="#203347" text-anchor="end" font-weight="400">88</text>
+<line x1="74.00" x2="660.00" y1="92.00" y2="92.00" stroke="#DDE5EB" stroke-width="1"/>
+<text x="63.00" y="97.00" font-size="14" fill="#203347" text-anchor="end" font-weight="400">110</text>
+<text x="132.60" y="392.00" font-size="15" fill="#203347" text-anchor="middle" font-weight="700">2D SLP</text>
+<rect x="91.96" y="229.26" width="38.50" height="132.74" fill="#4189B5"/>
+<text x="111.21" y="220.26" font-size="14" fill="#203347" text-anchor="middle" font-weight="700">54.08</text>
+<rect x="134.74" y="126.02" width="38.50" height="235.98" fill="#DE7B75"/>
+<text x="153.99" y="117.02" font-size="14" fill="#203347" text-anchor="middle" font-weight="700">96.14</text>
+<text x="249.80" y="392.00" font-size="15" fill="#203347" text-anchor="middle" font-weight="700">2D RC</text>
+<rect x="209.16" y="319.23" width="38.50" height="42.77" fill="#4189B5"/>
+<text x="228.41" y="310.23" font-size="14" fill="#203347" text-anchor="middle" font-weight="700">17.42</text>
+<rect x="251.94" y="307.64" width="38.50" height="54.36" fill="#DE7B75"/>
+<text x="271.19" y="298.64" font-size="14" fill="#203347" text-anchor="middle" font-weight="700">22.15</text>
+<text x="367.00" y="392.00" font-size="15" fill="#203347" text-anchor="middle" font-weight="700">2D RRC</text>
+<rect x="326.36" y="334.33" width="38.50" height="27.67" fill="#4189B5"/>
+<text x="345.61" y="325.33" font-size="14" fill="#203347" text-anchor="middle" font-weight="700">11.27</text>
+<rect x="369.14" y="326.83" width="38.50" height="35.17" fill="#DE7B75"/>
+<text x="388.39" y="317.83" font-size="14" fill="#203347" text-anchor="middle" font-weight="700">14.33</text>
+<text x="484.20" y="392.00" font-size="15" fill="#203347" text-anchor="middle" font-weight="700">3D RC</text>
+<rect x="443.56" y="356.65" width="38.50" height="5.35" fill="#4189B5"/>
+<text x="462.81" y="347.65" font-size="14" fill="#203347" text-anchor="middle" font-weight="700">2.18</text>
+<rect x="486.34" y="355.21" width="38.50" height="6.79" fill="#DE7B75"/>
+<text x="505.59" y="346.21" font-size="14" fill="#203347" text-anchor="middle" font-weight="700">2.77</text>
+<text x="601.40" y="392.00" font-size="15" fill="#203347" text-anchor="middle" font-weight="700">3D RRC</text>
+<rect x="560.76" y="358.54" width="38.50" height="3.46" fill="#4189B5"/>
+<text x="580.01" y="349.54" font-size="14" fill="#203347" text-anchor="middle" font-weight="700">1.41</text>
+<rect x="603.54" y="357.60" width="38.50" height="4.40" fill="#DE7B75"/>
+<text x="622.79" y="348.60" font-size="14" fill="#203347" text-anchor="middle" font-weight="700">1.79</text>
+<line x1="74.00" x2="660.00" y1="362.00" y2="362.00" stroke="#203347" stroke-width="1"/>
+</svg>

@@ -1,59 +1,42 @@
-# Reproducibility verification
+# Reproducing the application results
 
-## Scope
+## Run options
 
-This repository reproduces the rock–paper–scissors (RPS) and human activity recognition (HAR) application results in Figure 5, Supplementary Notes 5–6 and Supplementary Table 2 of the accompanying manuscript. Each task has three configurations: reservoir computing (RC), a single-layer perceptron (SLP), and a dimension-matched control without a physical reservoir.
+Use Python 3.12 and install `requirements.txt`. Each command writes to its own directory in `outputs/`. The reference tables and figures are in [verification/figures](verification/figures/).
 
-The recorded checks cover preprocessing, model training and evaluation, device mapping, empirical device variability and numerical figures. Device fabrication, experimental data acquisition, first-principles calculations, XPS/UPS analysis and array read-margin calculations are outside this repository's scope.
+| Command | Purpose |
+|---|---|
+| `python reproduce.py all` | Evaluate all checkpoints, calculate Tables S3–S6 and generate plots |
+| `python reproduce.py verify` | Evaluate checkpoints and compare accuracy statistics with the reference |
+| `python reproduce.py train` | Refit the 18 models with the selected regularization strengths |
+| `python reproduce.py cv` | Repeat five-fold model selection for six models and four regularization strengths |
+| `python make_figures.py` | Rebuild tables and plots from the bundled predictions |
+| `python prepare.py --download` | Reconstruct the prepared arrays from the official datasets |
 
-## Completed checks
+To run a subset, use `python reproduce.py verify --models RPS_RC HAR_RC`. To plot a full retraining run, use `python make_figures.py --results outputs/train/results.json`. To rebuild inputs from local archives, use `python prepare.py --rps-dir PATH_TO_RPS_ZIPS --har-archive PATH_TO_HAR_ZIP`.
 
-- **Reconstruction from official datasets:** inputs rebuilt from the official RPS and HAR archives matched the bundled binary images, signals, labels and partitions element by element. See [raw-input reconstruction evidence](verification/prepared_from_raw/SUCCESS.json).
-- **Training from scratch:** all 18 final fits (six configurations × three seeds) reproduced the saved weights, mapped weights, normalization means and scales exactly in the verified environment. See [training checks](verification/retrained/training_checks.json) and [completion record](verification/retrained/SUCCESS.json).
-- **Hyperparameter selection:** all 120 cross-validation fits (six configurations × five folds × four regularization values) matched the recorded accuracies, macro-F1 scores and confusion matrices, and selected the same parameters. See [cross-validation records](verification/cross_validation/).
-- **Empirical variability evaluation:** recomputation used three seeds per configuration and 100 draws per seed. Mean accuracies and the 2.5th–97.5th percentile ranges matched the archived results. See [checkpoint evaluation](verification/checkpoints/results.json).
-- **Measured device inputs:** reservoir-response and NVM-conductance spreadsheets are retained as numerical inputs; generated measurements are not substituted for experimental data.
-- **Portable package check:** the archive was extracted into a fresh directory and all six configurations were evaluated from another working directory. Predictions and variability statistics matched the references. The fresh-directory checkpoint check was repeated when preparing the GitHub repository.
+## Notes S6 and S7 · Classification
 
-## Verified numerical results
+For each task we compare a single-layer perceptron (SLP), a control using four-bit values without a reservoir, and a physical reservoir (RC). The RC model maps each word to the measured final current. Each signed readout weight uses two nonvolatile memory (NVM) cells.
 
-| Configuration | Accuracy without variability (%) | Mean accuracy with variability (%) |
-|---|---:|---:|
-| RPS_RC | 94.44 ± 0.86 | 93.62 |
-| RPS_SLP | 87.99 ± 2.19 | 87.19 |
-| RPS_without_reservoir | 91.85 ± 1.33 | 91.56 |
-| HAR_RC | 87.09 ± 0.37 | 82.73 |
-| HAR_SLP | 53.82 ± 3.98 | 53.82 |
-| HAR_without_reservoir | 75.96 ± 0.53 | 75.19 |
+- **Rock–paper–scissors (RPS).** Horizontal and vertical groups of four pixels yield 432 features per image at θ = 200 ms. Training uses the original image and four augmented views. Folds group all views of an image together.
+- **Human activity recognition (HAR).** Six channels, three sampling scales, two training-derived thresholds and two intervals (200 and 300 ms) yield 2,304 reservoir responses. Pooling gives 72 features. Training folds keep participants separate.
 
-Accuracy without variability is reported as the mean ± sample standard deviation across three training seeds. Accuracy with variability is averaged over the three seeds and 100 independent draws per seed. Unrounded results and percentile ranges are available in the linked JSON records.
+[Model selection](verification/cross_validation/) uses mapped macro-F1 on the training folds. The final seeds are 20261102, 20261103 and 20261104. [Table S3](verification/figures/S3_accuracy.csv) reports mean accuracy and sample SD across three seeds without variability and across 300 evaluations with variability (100 draws per seed). For each draw, measured reservoir responses are sampled per word and NVM conductances per cell. The latter remain fixed across test inputs. Fig. S32 averages row-normalized confusion matrices over the three seeds.
 
-## Run the checks
+## Note S8 · Energy
 
-Use Python 3.12 and install the pinned dependencies:
+[Four traces](data/pulses/) provide time in ms, voltage in V and recorded current in nA. The baseline is the median current where the voltage magnitude is below 1% of its peak. Trapezoidal integration of |V × (baseline − recorded current)| gives energy in pJ. The calculations use [pulse energies](verification/figures/pulse_energies.csv) rounded to 0.01 pJ.
 
-```bash
-python -m pip install -r requirements.txt
-python reproduce.py verify --output verification/checkpoints
-python reproduce.py train --output verification/retrained
-python reproduce.py cv --output verification/cross_validation
-python make_figures.py --results verification/checkpoints/results.json
-```
+- **Inference.** Count one stimulus per encoded 1, one final read per physical reservoir (PR) cell and one read per active NVM cell. Average the stimulus counts across the official test set. Both controls use NVM reads alone.
+- **Programming.** Start each cell at minimum conductance. Targets already there cost zero pulses. Potentiation step k takes k positive pulses. Depression step j takes 32 positive and j negative pulses. [Per-seed counts](verification/figures/programming_by_seed.csv) cover one write of the mapped readout.
 
-`verify` recomputes predictions from the supplied checkpoints; `train` refits the 18 final models; `cv` repeats the 120 cross-validation fits; and `make_figures.py` generates numerical accuracy, device-count and confusion-matrix SVG panels. See the [English README](README.md) or [Chinese README](README.zh-CN.md) for full instructions.
+## Note S9 · Layouts and efficiency
 
-To reconstruct the prepared datasets from their official archives:
+[Cell allocations](verification/figures/S35_allocation.csv) cover the two tasks run sequentially. Dedicated arrays reserve the peak PR and NVM counts separately. Reconfigurable arrays reserve the larger of the two active totals. The planar SLP uses the larger SLP readout. At a 50 μm pitch, projected area equals the number of occupied sites times the squared pitch. Each site holds one planar cell or eight stacked cells.
 
-```bash
-python prepare.py --download
-```
+For each task, divide accuracy (Table S3 percentage rounded to two decimals, then converted to a fraction) by unrounded inference energy in joules and projected area in mm². Table S6 expresses efficiency in 10³ J⁻¹ mm⁻². Area is relative to 2D RC and efficiency gains are relative to each task's 2D SLP. [Calculation code](src/analysis.py)
 
-Existing archives can also be supplied through the command-line arguments documented in the README. The prepared inputs are bundled, so `verify`, `train` and `cv` can run offline after dependencies are installed.
+## Verification
 
-## Environment and file integrity
-
-Verification used Python 3.12.14, NumPy 2.3.5, Pillow 13.0.0 and openpyxl 3.1.5, with CPU execution and two BLAS threads. Exact numerical agreement was established in this environment; Linux and macOS execution has not been tested.
-
-[SHA256SUMS.json](SHA256SUMS.json) records the SHA-256 digest of each tracked repository file except the checksum manifest itself. English filenames for the measured-input spreadsheets preserve the prefixes expected by the loader. Renaming these files does not alter their contents.
-
-The code and bundled inputs are available in the [public GitHub repository](https://github.com/caochangtian/DSRM-reservoir-computing). No software archive DOI has been assigned. Third-party dataset attribution and licensing are documented in [DATA_SOURCES.md](DATA_SOURCES.md) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+The reference environment uses Python 3.12.14, NumPy 2.3.5, Pillow 13.0.0 and openpyxl 3.1.5 on CPU. [Input reconstruction](verification/prepared_from_raw/SUCCESS.json) · [Training checks](verification/retrained/training_checks.json) · [Reference predictions](verification/checkpoints/) · [SHA-256 checksums](SHA256SUMS.json)

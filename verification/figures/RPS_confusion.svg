@@ -1,1 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="440" height="400" viewBox="0 0 440 400"><rect width="100%" height="100%" fill="white"/><text x="220" y="25" text-anchor="middle" font-family="Arial" font-size="17" fill="#222">RPS RC confusion matrix (%)</text><rect x="90.0" y="50.0" width="90.0" height="90.0" fill="#ef7e69" stroke="white"/><text x="135.0" y="100.0" text-anchor="middle" font-family="Arial" font-size="12" fill="#222">97.8</text><rect x="180.0" y="50.0" width="90.0" height="90.0" fill="#fffcfc" stroke="white"/><text x="225.0" y="100.0" text-anchor="middle" font-family="Arial" font-size="12" fill="#222">2.2</text><rect x="270.0" y="50.0" width="90.0" height="90.0" fill="#ffffff" stroke="white"/><text x="315.0" y="100.0" text-anchor="middle" font-family="Arial" font-size="12" fill="#222">0.0</text><rect x="90.0" y="140.0" width="90.0" height="90.0" fill="#fdeeeb" stroke="white"/><text x="135.0" y="190.0" text-anchor="middle" font-family="Arial" font-size="12" fill="#222">12.9</text><rect x="180.0" y="140.0" width="90.0" height="90.0" fill="#f18e7c" stroke="white"/><text x="225.0" y="190.0" text-anchor="middle" font-family="Arial" font-size="12" fill="#222">85.5</text><rect x="270.0" y="140.0" width="90.0" height="90.0" fill="#fffdfd" stroke="white"/><text x="315.0" y="190.0" text-anchor="middle" font-family="Arial" font-size="12" fill="#222">1.6</text><rect x="90.0" y="230.0" width="90.0" height="90.0" fill="#ffffff" stroke="white"/><text x="135.0" y="280.0" text-anchor="middle" font-family="Arial" font-size="12" fill="#222">0.0</text><rect x="180.0" y="230.0" width="90.0" height="90.0" fill="#ffffff" stroke="white"/><text x="225.0" y="280.0" text-anchor="middle" font-family="Arial" font-size="12" fill="#222">0.0</text><rect x="270.0" y="230.0" width="90.0" height="90.0" fill="#ee7b65" stroke="white"/><text x="315.0" y="280.0" text-anchor="middle" font-family="Arial" font-size="12" fill="#222">100.0</text><text x="135.0" y="340" text-anchor="middle" font-family="Arial" font-size="13" fill="#222">0</text><text x="75" y="100.0" text-anchor="middle" font-family="Arial" font-size="13" fill="#222">0</text><text x="225.0" y="340" text-anchor="middle" font-family="Arial" font-size="13" fill="#222">1</text><text x="75" y="190.0" text-anchor="middle" font-family="Arial" font-size="13" fill="#222">1</text><text x="315.0" y="340" text-anchor="middle" font-family="Arial" font-size="13" fill="#222">2</text><text x="75" y="280.0" text-anchor="middle" font-family="Arial" font-size="13" fill="#222">2</text><text x="225" y="370" text-anchor="middle" font-family="Arial" font-size="14" fill="#222">Predicted class</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 495" width="490" height="495" font-family="Arial, sans-serif">
+<rect x="0.00" y="0.00" width="490.00" height="495.00" fill="white"/>
+<text x="22.00" y="30.00" font-size="20" fill="#203347" text-anchor="start" font-weight="700">RPS · RC confusion matrix (%)</text>
+<text x="24.00" y="71.00" font-size="14" fill="#203347" text-anchor="start" font-weight="400">True</text>
+<text x="290.00" y="469.00" font-size="15" fill="#203347" text-anchor="middle" font-weight="400">Predicted class</text>
+<text x="172.00" y="68.00" font-size="14" fill="#203347" text-anchor="middle" font-weight="400">Rock</text>
+<text x="103.00" y="146.00" font-size="14" fill="#203347" text-anchor="end" font-weight="400">Rock</text>
+<rect x="113.00" y="82.00" width="117.00" height="117.00" fill="rgb(44,108,158)"/>
+<text x="172.00" y="146.00" font-size="14" fill="white" text-anchor="middle" font-weight="400">97.8</text>
+<rect x="231.00" y="82.00" width="117.00" height="117.00" fill="rgb(244,245,246)"/>
+<text x="290.00" y="146.00" font-size="14" fill="#203347" text-anchor="middle" font-weight="400">2.2</text>
+<rect x="349.00" y="82.00" width="117.00" height="117.00" fill="rgb(248,248,248)"/>
+<text x="408.00" y="146.00" font-size="14" fill="#203347" text-anchor="middle" font-weight="400">0.0</text>
+<text x="290.00" y="68.00" font-size="14" fill="#203347" text-anchor="middle" font-weight="400">Paper</text>
+<text x="103.00" y="264.00" font-size="14" fill="#203347" text-anchor="end" font-weight="400">Paper</text>
+<rect x="113.00" y="200.00" width="117.00" height="117.00" fill="rgb(221,230,236)"/>
+<text x="172.00" y="264.00" font-size="14" fill="#203347" text-anchor="middle" font-weight="400">12.9</text>
+<rect x="231.00" y="200.00" width="117.00" height="117.00" fill="rgb(70,126,169)"/>
+<text x="290.00" y="264.00" font-size="14" fill="white" text-anchor="middle" font-weight="400">85.5</text>
+<rect x="349.00" y="200.00" width="117.00" height="117.00" fill="rgb(245,246,247)"/>
+<text x="408.00" y="264.00" font-size="14" fill="#203347" text-anchor="middle" font-weight="400">1.6</text>
+<text x="408.00" y="68.00" font-size="14" fill="#203347" text-anchor="middle" font-weight="400">Scissors</text>
+<text x="103.00" y="382.00" font-size="14" fill="#203347" text-anchor="end" font-weight="400">Scissors</text>
+<rect x="113.00" y="318.00" width="117.00" height="117.00" fill="rgb(248,248,248)"/>
+<text x="172.00" y="382.00" font-size="14" fill="#203347" text-anchor="middle" font-weight="400">0.0</text>
+<rect x="231.00" y="318.00" width="117.00" height="117.00" fill="rgb(248,248,248)"/>
+<text x="290.00" y="382.00" font-size="14" fill="#203347" text-anchor="middle" font-weight="400">0.0</text>
+<rect x="349.00" y="318.00" width="117.00" height="117.00" fill="rgb(40,105,156)"/>
+<text x="408.00" y="382.00" font-size="14" fill="white" text-anchor="middle" font-weight="400">100.0</text>
+</svg>

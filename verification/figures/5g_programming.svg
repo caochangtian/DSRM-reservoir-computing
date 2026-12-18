@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 421" width="680" height="421" font-family="Arial, sans-serif">
+<rect x="0.00" y="0.00" width="680.00" height="421.00" fill="white"/>
+<text x="22.00" y="30.00" font-size="20" fill="#203347" text-anchor="start" font-weight="700">Weight programming energy (μJ)</text>
+<rect x="276.00" y="53.00" width="16.00" height="12.00" fill="#4189B5"/>
+<text x="298.00" y="65.00" font-size="14" fill="#203347" text-anchor="start" font-weight="400">SLP</text>
+<rect x="344.00" y="53.00" width="16.00" height="12.00" fill="#DE7B75"/>
+<text x="366.00" y="65.00" font-size="14" fill="#203347" text-anchor="start" font-weight="400">RC</text>
+<line x1="74.00" x2="660.00" y1="362.00" y2="362.00" stroke="#DDE5EB" stroke-width="1"/>
+<text x="63.00" y="367.00" font-size="14" fill="#203347" text-anchor="end" font-weight="400">0</text>
+<line x1="74.00" x2="660.00" y1="308.00" y2="308.00" stroke="#DDE5EB" stroke-width="1"/>
+<text x="63.00" y="313.00" font-size="14" fill="#203347" text-anchor="end" font-weight="400">6</text>
+<line x1="74.00" x2="660.00" y1="254.00" y2="254.00" stroke="#DDE5EB" stroke-width="1"/>
+<text x="63.00" y="259.00" font-size="14" fill="#203347" text-anchor="end" font-weight="400">12</text>
+<line x1="74.00" x2="660.00" y1="200.00" y2="200.00" stroke="#DDE5EB" stroke-width="1"/>
+<text x="63.00" y="205.00" font-size="14" fill="#203347" text-anchor="end" font-weight="400">18</text>
+<line x1="74.00" x2="660.00" y1="146.00" y2="146.00" stroke="#DDE5EB" stroke-width="1"/>
+<text x="63.00" y="151.00" font-size="14" fill="#203347" text-anchor="end" font-weight="400">24</text>
+<line x1="74.00" x2="660.00" y1="92.00" y2="92.00" stroke="#DDE5EB" stroke-width="1"/>
+<text x="63.00" y="97.00" font-size="14" fill="#203347" text-anchor="end" font-weight="400">30</text>
+<text x="220.50" y="392.00" font-size="15" fill="#203347" text-anchor="middle" font-weight="700">RPS</text>
+<rect x="155.90" y="233.17" width="61.20" height="128.83" fill="#4189B5"/>
+<text x="186.50" y="224.17" font-size="14" fill="#203347" text-anchor="middle" font-weight="700">14.31</text>
+<rect x="223.90" y="304.65" width="61.20" height="57.35" fill="#DE7B75"/>
+<text x="254.50" y="295.65" font-size="14" fill="#203347" text-anchor="middle" font-weight="700">6.37</text>
+<text x="513.50" y="392.00" font-size="15" fill="#203347" text-anchor="middle" font-weight="700">HAR</text>
+<rect x="448.90" y="135.36" width="61.20" height="226.64" fill="#4189B5"/>
+<text x="479.50" y="126.36" font-size="14" fill="#203347" text-anchor="middle" font-weight="700">25.18</text>
+<rect x="516.90" y="342.07" width="61.20" height="19.93" fill="#DE7B75"/>
+<text x="547.50" y="333.07" font-size="14" fill="#203347" text-anchor="middle" font-weight="700">2.21</text>
+<line x1="74.00" x2="660.00" y1="362.00" y2="362.00" stroke="#203347" stroke-width="1"/>
+</svg>

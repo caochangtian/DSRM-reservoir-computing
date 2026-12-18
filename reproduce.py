@@ -41,7 +41,7 @@ def evaluate(names,modeldir,out,mc=True):
     else:nz=z[0]
     for si,m in enumerate(models):
      rg=np.random.default_rng(np.random.SeedSequence([20261103,MODELS[name][1],si,draw]));pi=m['positive_indices'];mi=m['negative_indices'];gp=c.CYCLES[pi,rg.integers(160,size=pi.shape)];gm=c.CYCLES[mi,rg.integers(160,size=mi.shape)];w=m['mapped_weights'].copy();w[:-1]=(gp-gm)*m['amplitude']/m['span'];bank[si,draw]=(c.normalized(nz,m)@w).argmax(1)
-   vals=(bank==y).mean(-1).ravel()*100;result['with_variability']={'mean':float(vals.mean()),'q025':float(np.quantile(vals,.025)),'q975':float(np.quantile(vals,.975))};np.savez_compressed(out/f'{name}_predictions.npz',prediction=bank,y=y)
+   vals=(bank==y).mean(-1).ravel()*100;result['with_variability']={'mean':float(vals.mean()),'sd':float(np.std(vals,ddof=1)),'q025':float(np.quantile(vals,.025)),'q975':float(np.quantile(vals,.975))};np.savez_compressed(out/f'{name}_predictions.npz',prediction=bank,y=y)
    for key in ['mean','q025','q975']:assert abs(result['with_variability'][key]-ref['variability'][key])<1e-10,(name,key,result['with_variability'],ref['variability'])
   result['seconds']=time.time()-t;report[name]=result;(out/'results.json').write_text(json.dumps(report,indent=2));print(name,json.dumps({k:v for k,v in result.items() if k!='without_variability'}),'accuracy',result['without_variability']['mean'],flush=True)
  return report
@@ -69,11 +69,33 @@ def cross_validate(names,out):
   candidates=[dict(lam=lam,f1=float(np.mean([r['macro_f1'] for r in rows if r['model']==name and r['lam']==lam])),acc=float(np.mean([r['accuracy'] for r in rows if r['model']==name and r['lam']==lam]))) for lam in LAMS];winner=max(candidates,key=lambda a:(a['f1'],a['acc'],-a['lam']));assert winner['lam']==ref[MODELS[name][0]]['selected_lambda'];selected[name]=winner;(out/'cv_selection.json').write_text(json.dumps(selected,indent=2))
  return selected
 
-def main():
- p=argparse.ArgumentParser();p.add_argument('command',choices=['verify','train','cv']);p.add_argument('--models',nargs='+',choices=list(MODELS),default=list(MODELS));p.add_argument('--output',type=Path,default=ROOT/'verification/current');p.add_argument('--no-variability',action='store_true');a=p.parse_args();a.output.mkdir(parents=True,exist_ok=True)
- if a.command=='cv':cross_validate(a.models,a.output)
- else:
-  modeldir=train(a.models,a.output) if a.command=='train' else ROOT/'models';evaluate(a.models,modeldir,a.output,not a.no_variability)
- (a.output/'SUCCESS.json').write_text(json.dumps({'command':a.command,'models':a.models,'numpy':np.__version__,'python':sys.version},indent=2));print('SUCCESS',flush=True)
-if __name__=='__main__':main()
 
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('command', choices=['all', 'verify', 'train', 'cv'])
+    parser.add_argument('--models', nargs='+', choices=list(MODELS), default=list(MODELS))
+    parser.add_argument('--output', type=Path)
+    parser.add_argument('--no-variability', action='store_true')
+    args = parser.parse_args()
+    if args.command == 'all' and (args.no_variability or args.models != list(MODELS)):
+        parser.error('all requires the six models and variability evaluation')
+    out = args.output or ROOT / 'outputs' / args.command
+    out.mkdir(parents=True, exist_ok=True)
+    success = out / 'SUCCESS.json'
+    if success.exists():
+        success.unlink()
+    if args.command == 'cv':
+        cross_validate(args.models, out)
+    else:
+        models = train(args.models, out) if args.command == 'train' else ROOT / 'models'
+        evaluate(args.models, models, out, not args.no_variability)
+        if args.command == 'all':
+            from make_figures import generate
+            generate(out / 'results.json', out)
+    success.write_text(json.dumps(dict(command=args.command, models=args.models,
+                                      numpy=np.__version__, python=sys.version), indent=2))
+    print('SUCCESS', out, flush=True)
+
+
+if __name__ == '__main__':
+    main()
